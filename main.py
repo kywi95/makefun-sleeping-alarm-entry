@@ -3,6 +3,8 @@
 # Joke-nya: alarm tidak diabaikan, melainkan salah ditafsirkan sebagai
 # latihan kebakaran di dalam mimpi — jadi respons "aman"-nya justru
 # mengungsi makin dalam ke tidur, bukan bangun. Punchline di akhir.
+# Revisi: frasa "evacuated deeper" dipertahankan sebagai beat terakhir
+# karena kontras evakuasi vs tidur adalah inti lucunya.
 ENTRY = (
     "My alarm rang, but I thought it was my dream's fire drill, "
     "so I evacuated deeper into sleep."
